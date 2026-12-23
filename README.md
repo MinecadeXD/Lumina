@@ -1,8 +1,18 @@
+> [!WARNING]
+> **This repository has been archived and is no longer maintained.**
+>
+> This project has been discontinued due to a lack of time and interest in continuing its development and maintenance.
+>
+> The repository is preserved in its current state for reference purposes. However, **there is no guarantee that the project will work as intended.** It may contain outdated code, unresolved issues, or compatibility problems.
+>
+> No further updates, bug fixes, or support should be expected.
+>
+> **Use at your own discretion.**
+
+
 # Lumina
 
 Lumina is a self-hosted AI assistant for Discord, written in TypeScript. It responds to Discord messages and slash commands, stores conversations and user memories in a local SQLite database, and can route requests across configured AI providers.
-
-> **Project status:** The package is marked as private in `package.json`. This repository does not currently declare a published npm package.
 
 ## Features
 
